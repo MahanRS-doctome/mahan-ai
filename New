@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827">
+<title>ماهان AI · نسخه ۰.۳</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#eef4ff;font-family:Tahoma,Arial;line-height:1.85}.wrap{max-width:920px;margin:auto;padding:16px}.top,.card,.stat{background:#141f32;border:1px solid #2b3c58;border-radius:16px;padding:16px;margin:12px 0}.top{display:flex;align-items:center;gap:12px}.logo{background:linear-gradient(135deg,#3778e8,#8c68ff);border-radius:14px;padding:10px;font-size:25px}h1{font-size:21px;margin:0}h2{font-size:17px;margin:0 0 10px}.muted{color:#a6b6ce;font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat b{display:block;color:#85b5ff;font-size:23px}.channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}.channel{background:#1b2a42;border:1px solid #2b3c58;padding:12px;border-radius:12px}.channel b{display:block}.tag{color:#b9cced;font-size:12px}label{display:block;margin:10px 0 4px;font-size:13px}input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid #405474;background:#0d1728;color:white;font:inherit}textarea{min-height:110px}button,.btn{display:inline-block;border:0;border-radius:10px;background:#397ce8;color:white;padding:11px 15px;font:inherit;font-weight:bold;margin:8px 4px 0 0;text-decoration:none;cursor:pointer}.secondary{background:#34445f}.notice{background:#332b18;border:1px solid #725f31;color:#ffe4a0;border-radius:12px;padding:12px;font-size:12px}.good{background:#173326;border:1px solid #286747;color:#b9f4ce;border-radius:12px;padding:12px;font-size:13px}.warn{background:#332b18;border:1px solid #725f31;color:#ffe4a0;border-radius:12px;padding:12px;font-size:13px}.pill{display:inline-block;border-radius:30px;padding:3px 10px;background:#263b5c;color:#cfe0ff;font-size:12px}.draft{border-top:1px solid #2b3c58;padding:12px 0}.draft pre{white-space:pre-wrap;background:#0d1728;border-radius:10px;padding:10px;font:inherit;font-size:13px}.empty{text-align:center;color:#a6b6ce;padding:16px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.small{font-size:12px;color:#a6b6ce}a{color:#9bc2ff}@media(max-width:500px){.wrap{padding:10px}.stat{padding:10px}.stat b{font-size:19px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="logo">🤖</div><div><h1>ماهان AI</h1><div class="muted">پنل مدیریت محتوا · نسخه آزمایشی ۰٫۳</div></div></header>
+<div class="grid"><div class="stat"><b>۴</b><span class="muted">کانال تعریف‌شده</span></div><div class="stat"><b id="count">۰</b><span class="muted">پیش‌نویس ذخیره‌شده</span></div><div class="stat"><b>۰</b><span class="muted">ارسال خودکار واقعی</span></div></div>
+<section class="card"><h2>📡 کانال‌های متصل‌شده در برنامه</h2><div class="channels">
+<div class="channel"><b>روبیکا · کانال اول</b><span class="tag">والپیپر، بیوگرافی، GIF و ادیت</span></div>
+<div class="channel"><b>روبیکا · MRSGP_editor_gametv</b><span class="tag">مقصد لینک ویدئوهای آپارات</span></div>
+<div class="channel"><b>بله</b><span class="tag">والپیپر، بیوگرافی و GIF</span></div>
+<div class="channel"><b>آپارات · MRSGP_editor_gametv</b><span class="tag">منبع ویدئوهای گیمینگ</span></div></div></section>
+<section class="card"><h2>🔎 بررسی کانال آپارات</h2>
+<div class="good">صفحه عمومی کانال باز شد و نام کانال با لینک ارسالی مطابقت دارد.</div>
+<p><b>MRSGP_editor_gametv</b></p><p class="muted">در زمان بررسی صفحه عمومی: ۷۲ دنبال‌کننده و حدود ۱٫۸ هزار بازدید ویدئو نمایش داده می‌شد. ویدئوهای قابل مشاهده در فهرست صفحه با زمان انتشار حدود ۹ ماه قبل نشان داده شده‌اند.</p>
+<p class="small">این اطلاعات یک‌بار از صفحه عمومی خوانده شده و پایش زنده یا تشخیص خودکار آپلود جدید نیست.</p>
+<a class="btn" href="https://www.aparat.com/MRSGP_editor_gametv/short-videos" target="_blank" rel="noopener">باز کردن کانال آپارات</a>
+</section>
+<section class="card"><h2>🎬 آماده‌سازی ویدئوی آپارات برای روبیکا</h2>
+<label>لینک ویدئوی جدید آپارات</label><input id="videoUrl" type="url" placeholder="https://www.aparat.com/v/…">
+<label>عنوان یا موضوع ویدئو</label><input id="topic" maxlength="160" placeholder="مثلاً ادیت جدید کالاف دیوتی">
+<button id="make">ساخت کپشن پیشنهادی</button>
+<div id="preview" hidden><label>کپشن پیشنهادی برای کانال روبیکا</label><textarea id="caption"></textarea><div class="row"><button id="save">ذخیره پیش‌نویس</button><button class="secondary" id="copy">کپی کپشن و لینک</button></div></div>
+<p class="small">این بخش فعلاً کپشن نمونه می‌سازد و پیش‌نویس ذخیره می‌کند؛ هنوز به سرویس هوش مصنوعی یا روبیکا وصل نیست.</p>
+</section>
+<section class="card"><h2>🗂️ پیش‌نویس‌ها</h2><div id="drafts" class="empty">هنوز پیش‌نویسی نداری.</div></section>
+<section class="card"><h2>⚙️ وضعیت خودکارسازی</h2>
+<div class="warn"><b>غیرفعال — اتصال واقعی هنوز برقرار نشده است.</b><br>برای تشخیص خودکار ویدئوها به یک سرویس میزبانی‌شده و منبع داده پایدار نیاز داریم. برای انتشار روبیکا نیز دسترسی رسمی و مجاز لازم است. این فایل به‌تنهایی در پس‌زمینه اجرا نمی‌شود و چیزی منتشر نمی‌کند.</div>
+<ul class="muted"><li>شناسایی ویدئوی جدید آپارات: در انتظار اتصال سرور</li><li>تولید کپشن با مدل هوش مصنوعی: در انتظار اتصال API</li><li>ارسال به کانال دوم روبیکا: در انتظار روش رسمی و مجوز کانال</li><li>جلوگیری از ارسال تکراری: در نسخه سروری پیاده‌سازی می‌شود</li></ul>
+</section>
+<div class="notice">امنیت: رمز حساب، کد یک‌بارمصرف، کوکی نشست یا توکن را داخل این صفحه یا چت وارد نکن. هر اتصال بعدی باید از مسیر رسمی و با نگهداری امن اطلاعات روی سرور انجام شود.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);let drafts=[];try{drafts=JSON.parse(localStorage.getItem('mahanDraftsV03')||'[]')}catch(e){}
+function render(){ $('count').textContent=drafts.length;$('drafts').innerHTML='';if(!drafts.length){$('drafts').className='empty';$('drafts').textContent='هنوز پیش‌نویسی نداری.';return}$('drafts').className='';drafts.slice().reverse().forEach((d,i)=>{const a=document.createElement('article');a.className='draft';const b=document.createElement('b');b.textContent=d.topic;const m=document.createElement('div');m.className='muted';m.textContent=d.date+' · روبیکا MRSGP_editor_gametv';const p=document.createElement('pre');p.textContent=d.caption+'\n\n'+d.url;const del=document.createElement('button');del.className='secondary';del.textContent='حذف';del.onclick=()=>{drafts.splice(drafts.length-1-i,1);persist()};a.append(b,m,p,del);$('drafts').append(a)})}
+function persist(){localStorage.setItem('mahanDraftsV03',JSON.stringify(drafts));render()}
+$('make').onclick=()=>{const topic=$('topic').value.trim(),url=$('videoUrl').value.trim();if(!topic){alert('عنوان یا موضوع ویدئو را وارد کن.');return}if(!url||!/^https?:\/\/(www\.)?aparat\.com\//i.test(url)){alert('لینک عمومی ویدئوی آپارات را وارد کن.');return}const cap='🎮 ویدئوی جدید در کانال ما!\n\n'+topic+'\n\nبرای تماشای ویدئو روی لینک زیر بزنید 👇\n'+url+'\n\n#گیمینگ #ادیت #آپارات';$('caption').value=cap;$('preview').hidden=false};
+$('save').onclick=()=>{drafts.push({topic:$('topic').value.trim(),url:$('videoUrl').value.trim(),caption:$('caption').value,date:new Date().toLocaleString('fa-IR')});persist();alert('پیش‌نویس ذخیره شد.')};
+$('copy').onclick=async()=>{const t=$('caption').value+'\n\n'+$('videoUrl').value;try{await navigator.clipboard.writeText(t);alert('کپشن و لینک کپی شد.')}catch(e){alert('کپی خودکار در این مرورگر در دسترس نیست؛ متن را دستی انتخاب و کپی کن.')}};
+render();
+</script></body></html>
